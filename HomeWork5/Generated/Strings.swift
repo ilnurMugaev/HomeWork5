@@ -44,6 +44,28 @@ internal enum L10n {
       }
     }
   }
+  internal enum Formats {
+    /// Currency
+    internal static let currency = L10n.tr("Localizable", "formats.currency", fallback: "Currency")
+    /// Date
+    internal static let date = L10n.tr("Localizable", "formats.date", fallback: "Date")
+    /// Distance
+    internal static let distance = L10n.tr("Localizable", "formats.distance", fallback: "Distance")
+    /// Current language
+    internal static let language = L10n.tr("Localizable", "formats.language", fallback: "Current language")
+    /// The interface language follows the device settings or the Xcode scheme (Edit Scheme → App Language).
+    internal static let languageFooter = L10n.tr("Localizable", "formats.languageFooter", fallback: "The interface language follows the device settings or the Xcode scheme (Edit Scheme → App Language).")
+    /// Language
+    internal static let languageSection = L10n.tr("Localizable", "formats.languageSection", fallback: "Language")
+    /// Values are formatted using the current locale’s rules: separators, currency and units of measurement.
+    internal static let localeFooter = L10n.tr("Localizable", "formats.localeFooter", fallback: "Values are formatted using the current locale’s rules: separators, currency and units of measurement.")
+    /// Number
+    internal static let number = L10n.tr("Localizable", "formats.number", fallback: "Number")
+    /// Regional formats
+    internal static let section = L10n.tr("Localizable", "formats.section", fallback: "Regional formats")
+    /// Formats
+    internal static let title = L10n.tr("Localizable", "formats.title", fallback: "Formats")
+  }
   internal enum Status {
     internal enum Failed {
       /// Something went wrong
@@ -53,6 +75,8 @@ internal enum L10n {
   internal enum Tab {
     /// Feed
     internal static let feed = L10n.tr("Localizable", "tab.feed", fallback: "Feed")
+    /// Formats
+    internal static let formats = L10n.tr("Localizable", "tab.formats", fallback: "Formats")
     /// Users
     internal static let users = L10n.tr("Localizable", "tab.users", fallback: "Users")
   }

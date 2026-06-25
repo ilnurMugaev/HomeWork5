@@ -26,6 +26,7 @@
 		AA0000000000000000000070 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000050 /* Assets.xcassets */; };
 		AA00000000000000000000A0 /* AppCoreServices in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000090 /* AppCoreServices */; };
 		AA00000000000000000000A1 /* UIComponents in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000091 /* UIComponents */; };
+		AA00000000000000000000D1 /* FormatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C1 /* FormatsView.swift */; };
 		AA00000000000000000000D2 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C2 /* Strings.swift */; };
 		AA00000000000000000000D3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F0 /* Localizable.strings */; };
 		AA00000000000000000000D4 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F1 /* Localizable.stringsdict */; };
@@ -50,6 +51,7 @@
 		AA000000000000000000004E /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
 		AA000000000000000000004F /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000050 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA00000000000000000000C1 /* FormatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatsView.swift; sourceTree = "<group>"; };
 		AA00000000000000000000C2 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
 		AA00000000000000000000E0 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		AA00000000000000000000E1 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -145,6 +147,7 @@
 				AA0000000000000000000081 /* Root */,
 				AA0000000000000000000082 /* Users */,
 				AA0000000000000000000086 /* Feed */,
+				AA0000000000000000000100 /* Settings */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -215,6 +218,14 @@
 				AA000000000000000000004F /* FeedView.swift */,
 			);
 			path = View;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000100 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000C1 /* FormatsView.swift */,
+			);
+			path = Settings;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000101 /* Generated */ = {
@@ -345,6 +356,7 @@
 				AA000000000000000000006D /* UsersListView.swift in Sources */,
 				AA000000000000000000006E /* Post.swift in Sources */,
 				AA000000000000000000006F /* FeedView.swift in Sources */,
+				AA00000000000000000000D1 /* FormatsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

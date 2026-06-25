@@ -15,6 +15,9 @@ struct RootView: View {
             
             FeedScreen()
                 .tabItem { Label(L10n.Tab.feed, systemImage: "newspaper") }
+            
+            FormatsView()
+                .tabItem { Label(L10n.Tab.formats, systemImage: "globe") }
         }
     }
 }

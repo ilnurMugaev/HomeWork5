@@ -1,5 +1,6 @@
 "tab.users" = "Users";
 "tab.feed" = "Feed";
+"tab.formats" = "Formats";
 
 "users.title" = "Users (MVVM)";
 "feed.title" = "Feed (Flux)";
@@ -15,3 +16,14 @@
 
 "users.cache.empty" = "The cache is empty. Load from the network first.";
 "feed.cache.empty" = "The cache is empty. Load the feed from the network first.";
+
+"formats.title" = "Formats";
+"formats.section" = "Regional formats";
+"formats.date" = "Date";
+"formats.number" = "Number";
+"formats.currency" = "Currency";
+"formats.distance" = "Distance";
+"formats.localeFooter" = "Values are formatted using the current locale’s rules: separators, currency and units of measurement.";
+"formats.languageSection" = "Language";
+"formats.language" = "Current language";
+"formats.languageFooter" = "The interface language follows the device settings or the Xcode scheme (Edit Scheme → App Language).";

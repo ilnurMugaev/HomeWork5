@@ -1,5 +1,6 @@
 "tab.users" = "Пользователи";
 "tab.feed" = "Лента";
+"tab.formats" = "Форматы";
 
 "users.title" = "Пользователи (MVVM)";
 "feed.title" = "Лента (Flux)";
@@ -15,3 +16,14 @@
 
 "users.cache.empty" = "Кэш пуст. Сначала выполните загрузку из сети.";
 "feed.cache.empty" = "Кэш пуст. Сначала загрузите ленту из сети.";
+
+"formats.title" = "Форматы";
+"formats.section" = "Региональные форматы";
+"formats.date" = "Дата";
+"formats.number" = "Число";
+"formats.currency" = "Валюта";
+"formats.distance" = "Расстояние";
+"formats.localeFooter" = "Значения отформатированы по правилам текущей локали: разделители, валюта и единицы измерения.";
+"formats.languageSection" = "Язык";
+"formats.language" = "Текущий язык";
+"formats.languageFooter" = "Язык интерфейса берётся из настроек устройства или схемы Xcode (Edit Scheme → App Language).";
