@@ -14,7 +14,7 @@ struct UsersListView: View {
     var body: some View {
         NavigationStack {
             content
-                .navigationTitle("Пользователи (MVVM)")
+                .navigationTitle(L10n.Users.title)
                 .toolbar {
                     ToolbarItemGroup(placement: .topBarTrailing) {
                         Button {
@@ -22,11 +22,13 @@ struct UsersListView: View {
                         } label: {
                             Image(systemName: "arrow.down.circle")
                         }
+                        .accessibilityLabel(L10n.Action.loadFromNetwork)
                         Button {
                             viewModel.loadFromCache()
                         } label: {
                             Image(systemName: "tray.full")
                         }
+                        .accessibilityLabel(L10n.Action.loadFromCache)
                     }
                 }
                 .task {
@@ -41,12 +43,12 @@ struct UsersListView: View {
         case .failed(let message):
             StatusBannerView(
                 systemImage: "exclamationmark.triangle",
-                title: "Не получилось",
+                title: L10n.Status.Failed.title,
                 message: message
             )
         case .idle, .loading:
             if viewModel.cells.isEmpty {
-                ProgressView("Загрузка...")
+                ProgressView(L10n.Common.loading)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 list
@@ -69,9 +71,12 @@ struct UsersListView: View {
     private var sectionTitle: String {
         switch viewModel.state {
         case .loaded(let fromCache):
-            return fromCache ? "Из кэша: \(viewModel.cells.count)" : "Из сети: \(viewModel.cells.count)"
+            let count = viewModel.cells.count
+            return fromCache
+                ? L10n.Users.Section.fromCache(count)
+                : L10n.Users.Section.fromNetwork(count)
         default:
-            return "Пользователи"
+            return L10n.Users.Section.default
         }
     }
 }

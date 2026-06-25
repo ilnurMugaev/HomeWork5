@@ -14,7 +14,7 @@ struct FeedScreen: View {
     var body: some View {
         NavigationStack {
             FeedView(store: appStore.feed, session: appStore.session)
-                .navigationTitle("Лента (Flux)")
+                .navigationTitle(L10n.Feed.title)
         }
     }
 }
@@ -33,11 +33,13 @@ struct FeedView: View {
                     } label: {
                         Image(systemName: "arrow.down.circle")
                     }
+                    .accessibilityLabel(L10n.Action.loadFromNetwork)
                     Button {
                         store.dispatch(.reloadFromCache)
                     } label: {
                         Image(systemName: "tray.full")
                     }
+                    .accessibilityLabel(L10n.Action.loadFromCache)
                 }
             }
             .task {
@@ -51,12 +53,12 @@ struct FeedView: View {
         case .failed(let message):
             StatusBannerView(
                 systemImage: "exclamationmark.triangle",
-                title: "Не получилось",
+                title: L10n.Status.Failed.title,
                 message: message
             )
         case .idle, .loading:
             if store.state.posts.isEmpty {
-                ProgressView("Загрузка...")
+                ProgressView(L10n.Common.loading)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 list
@@ -68,7 +70,7 @@ struct FeedView: View {
     
     private var list: some View {
         List {
-            Section(store.state.fromCache ? "Из кэша: \(store.state.posts.count)" : "Из сети: \(store.state.posts.count)") {
+            Section(sectionTitle) {
                 ForEach(store.state.posts) { post in
                     ListCardView(title: post.title, subtitle: post.body)
                 }
@@ -76,8 +78,15 @@ struct FeedView: View {
         }
     }
     
+    private var sectionTitle: String {
+        let count = store.state.posts.count
+        return store.state.fromCache
+            ? L10n.Feed.Section.fromCache(count)
+            : L10n.Feed.Section.fromNetwork(count)
+    }
+    
     private var footer: some View {
-        Text("Обновлений за сессию: \(session.refreshCount)")
+        Text(L10n.Feed.Session.refreshCount(session.refreshCount))
             .font(.caption)
             .foregroundStyle(.secondary)
             .padding(8)

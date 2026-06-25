@@ -67,7 +67,7 @@ final class FeedStore: FluxStore {
             if let posts = try storage.load([Post].self, forKey: cacheKey) {
                 dispatch(.loaded(posts, fromCache: true))
             } else {
-                dispatch(.failed("Кэш пуст. Сначала загрузите ленту из сети."))
+                dispatch(.failed(L10n.Feed.Cache.empty))
             }
         } catch {
             dispatch(.failed(error.localizedDescription))

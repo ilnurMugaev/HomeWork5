@@ -45,7 +45,7 @@ final class UsersListViewModel: ObservableObject {
             if let users = try storage.load([User].self, forKey: cacheKey) {
                 apply(users, fromCache: true)
             } else {
-                state = .failed("Кэш пуст. Сначала выполните загрузку из сети.")
+                state = .failed(L10n.Users.Cache.empty)
             }
         } catch {
             state = .failed(error.localizedDescription)

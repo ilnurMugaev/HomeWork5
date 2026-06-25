@@ -11,10 +11,10 @@ struct RootView: View {
     var body: some View {
         TabView {
             UsersListView()
-                .tabItem { Label("Пользователи", systemImage: "person.3") }
+                .tabItem { Label(L10n.Tab.users, systemImage: "person.3") }
             
             FeedScreen()
-                .tabItem { Label("Лента", systemImage: "newspaper") }
+                .tabItem { Label(L10n.Tab.feed, systemImage: "newspaper") }
         }
     }
 }
