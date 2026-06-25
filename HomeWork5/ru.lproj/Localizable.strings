@@ -1,0 +1,17 @@
+"tab.users" = "Пользователи";
+"tab.feed" = "Лента";
+
+"users.title" = "Пользователи (MVVM)";
+"feed.title" = "Лента (Flux)";
+
+"common.loading" = "Загрузка…";
+
+"status.failed.title" = "Не получилось";
+
+"users.section.default" = "Пользователи";
+
+"action.loadFromNetwork" = "Загрузить из сети";
+"action.loadFromCache" = "Загрузить из кэша";
+
+"users.cache.empty" = "Кэш пуст. Сначала выполните загрузку из сети.";
+"feed.cache.empty" = "Кэш пуст. Сначала загрузите ленту из сети.";

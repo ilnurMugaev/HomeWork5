@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>users.section.fromNetwork</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>d</string>
+            <key>one</key>
+            <string>%d пользователь из сети</string>
+            <key>few</key>
+            <string>%d пользователя из сети</string>
+            <key>many</key>
+            <string>%d пользователей из сети</string>
+            <key>other</key>
+            <string>%d пользователей из сети</string>
+        </dict>
+    </dict>
+
+    <key>users.section.fromCache</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>d</string>
+            <key>one</key>
+            <string>%d пользователь из кэша</string>
+            <key>few</key>
+            <string>%d пользователя из кэша</string>
+            <key>many</key>
+            <string>%d пользователей из кэша</string>
+            <key>other</key>
+            <string>%d пользователей из кэша</string>
+        </dict>
+    </dict>
+
+    <key>feed.section.fromNetwork</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>d</string>
+            <key>one</key>
+            <string>%d пост из сети</string>
+            <key>few</key>
+            <string>%d поста из сети</string>
+            <key>many</key>
+            <string>%d постов из сети</string>
+            <key>other</key>
+            <string>%d постов из сети</string>
+        </dict>
+    </dict>
+
+    <key>feed.section.fromCache</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>d</string>
+            <key>one</key>
+            <string>%d пост из кэша</string>
+            <key>few</key>
+            <string>%d поста из кэша</string>
+            <key>many</key>
+            <string>%d постов из кэша</string>
+            <key>other</key>
+            <string>%d постов из кэша</string>
+        </dict>
+    </dict>
+
+    <key>feed.session.refreshCount</key>
+    <dict>
+        <key>NSStringLocalizedFormatKey</key>
+        <string>%#@count@</string>
+        <key>count</key>
+        <dict>
+            <key>NSStringFormatSpecTypeKey</key>
+            <string>NSStringPluralRuleType</string>
+            <key>NSStringFormatValueTypeKey</key>
+            <string>d</string>
+            <key>one</key>
+            <string>%d обновление за сессию</string>
+            <key>few</key>
+            <string>%d обновления за сессию</string>
+            <key>many</key>
+            <string>%d обновлений за сессию</string>
+            <key>other</key>
+            <string>%d обновлений за сессию</string>
+        </dict>
+    </dict>
+</dict>
+</plist>

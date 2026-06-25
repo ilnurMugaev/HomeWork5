@@ -1,0 +1,12 @@
+input_dir: HomeWork5
+output_dir: HomeWork5/Generated
+
+strings:
+  inputs:
+    - en.lproj
+  outputs:
+    - templateName: structured-swift5
+      output: Strings.swift
+      params:
+        enumName: L10n
+        publicAccess: false

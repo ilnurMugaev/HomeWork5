@@ -1,0 +1,17 @@
+"tab.users" = "Users";
+"tab.feed" = "Feed";
+
+"users.title" = "Users (MVVM)";
+"feed.title" = "Feed (Flux)";
+
+"common.loading" = "Loading…";
+
+"status.failed.title" = "Something went wrong";
+
+"users.section.default" = "Users";
+
+"action.loadFromNetwork" = "Load from network";
+"action.loadFromCache" = "Load from cache";
+
+"users.cache.empty" = "The cache is empty. Load from the network first.";
+"feed.cache.empty" = "The cache is empty. Load the feed from the network first.";

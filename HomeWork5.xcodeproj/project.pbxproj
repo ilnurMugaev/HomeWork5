@@ -26,6 +26,9 @@
 		AA0000000000000000000070 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000050 /* Assets.xcassets */; };
 		AA00000000000000000000A0 /* AppCoreServices in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000090 /* AppCoreServices */; };
 		AA00000000000000000000A1 /* UIComponents in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000091 /* UIComponents */; };
+		AA00000000000000000000D2 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000C2 /* Strings.swift */; };
+		AA00000000000000000000D3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F0 /* Localizable.strings */; };
+		AA00000000000000000000D4 /* Localizable.stringsdict in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000000F1 /* Localizable.stringsdict */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -47,6 +50,11 @@
 		AA000000000000000000004E /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
 		AA000000000000000000004F /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000050 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA00000000000000000000C2 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		AA00000000000000000000E0 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AA00000000000000000000E1 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		AA00000000000000000000E2 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = en; path = en.lproj/Localizable.stringsdict; sourceTree = "<group>"; };
+		AA00000000000000000000E3 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.stringsdict; name = ru; path = ru.lproj/Localizable.stringsdict; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -85,6 +93,9 @@
 				AA0000000000000000000006 /* DI */,
 				AA0000000000000000000007 /* Flux */,
 				AA0000000000000000000008 /* Features */,
+				AA0000000000000000000101 /* Generated */,
+				AA00000000000000000000F0 /* Localizable.strings */,
+				AA00000000000000000000F1 /* Localizable.stringsdict */,
 				AA0000000000000000000050 /* Assets.xcassets */,
 			);
 			path = HomeWork5;
@@ -206,6 +217,14 @@
 			path = View;
 			sourceTree = "<group>";
 		};
+		AA0000000000000000000101 /* Generated */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000C2 /* Strings.swift */,
+			);
+			path = Generated;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -213,6 +232,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = AA0000000000000000000033 /* Build configuration list for PBXNativeTarget "HomeWork5" */;
 			buildPhases = (
+				AA0000000000000000000120 /* SwiftGen */,
 				AA0000000000000000000020 /* Sources */,
 				AA0000000000000000000021 /* Frameworks */,
 				AA0000000000000000000022 /* Resources */,
@@ -252,6 +272,7 @@
 			knownRegions = (
 				en,
 				Base,
+				ru,
 			);
 			mainGroup = AA0000000000000000000002;
 			packageReferences = (
@@ -273,12 +294,33 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA0000000000000000000070 /* Assets.xcassets in Resources */,
+				AA00000000000000000000D3 /* Localizable.strings in Resources */,
+				AA00000000000000000000D4 /* Localizable.stringsdict in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		AA0000000000000000000120 /* SwiftGen */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftGen;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which swiftgen >/dev/null; then\n  swiftgen config run --config \"$SRCROOT/swiftgen.yml\"\nelse\n  echo \"warning: SwiftGen не установлен (brew install swiftgen). Используется закоммиченный Generated/Strings.swift.\"\nfi\n";
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -286,6 +328,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AA00000000000000000000D2 /* Strings.swift in Sources */,
 				AA0000000000000000000060 /* HomeWork5App.swift in Sources */,
 				AA0000000000000000000061 /* ServiceLocator.swift in Sources */,
 				AA0000000000000000000062 /* Injected.swift in Sources */,
@@ -308,6 +351,24 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
+		AA00000000000000000000F0 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA00000000000000000000E0 /* en */,
+				AA00000000000000000000E1 /* ru */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000F1 /* Localizable.stringsdict */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AA00000000000000000000E2 /* en */,
+				AA00000000000000000000E3 /* ru */,
+			);
+			name = Localizable.stringsdict;
+			sourceTree = "<group>";
+		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
